@@ -5,5 +5,6 @@
   "inventory-menu.h": "f3dbf379017b07e8689eb1a8db83da8efb4e8f0f5027f13d92e749739fb5317b",
   "weapon-catalog.h": "19f5f8354e7e31289c0c2628238f184ecc8099ffbf7bee47508995a3511f686a",
   "auto-fight-text.h": "a4d622bc7a465393c69801aa80d021dea572b514b48bebf22a0ae13bc29ae445",
-  "ghozt-walker.h": "3658df06ff456a1ab0667d71f38038f5c4aa53b8764f2c6639578cff61581c4a"
+  "ghozt-walker.h": "3658df06ff456a1ab0667d71f38038f5c4aa53b8764f2c6639578cff61581c4a",
+  "unlock-catalog.h": "eeae665b24ee99a2a1e222c2db926e87123d241afa4b2b56d4ce4c43d138f41a"
 }
